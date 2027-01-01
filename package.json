@@ -122,7 +122,7 @@
     "svelte": "^5.20.0",
     "svelte-check": "*",
     "typescript": "^6.0.3",
-    "vite": "8.2.1",
+    "vite": "8.4.6",
     "vite-plugin-solid": "^2.11.0",
     "vitest": "^4.1.11",
     "vue": "^3.5.43"
